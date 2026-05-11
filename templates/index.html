@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Library API</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="/">Book Library API</a>
+
+        <div>
+            <a href="/" class="btn btn-light btn-sm">Home</a>
+            <a href="/books-page" class="btn btn-outline-light btn-sm">Books</a>
+            <a href="/add-book-page" class="btn btn-warning btn-sm">Add Book</a>
+            <a href="/docs" class="btn btn-success btn-sm">API Docs</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">Smart Book Library Management System</h1>
+        <p class="lead mt-3">
+            A modern RESTful API web application for managing book collections, authors,
+            categories, publication years, and pricing details.
+        </p>
+
+        <div class="mt-4">
+            <a href="/books-page" class="btn btn-primary btn-lg">View Books</a>
+            <a href="/add-book-page" class="btn btn-outline-dark btn-lg">Add New Book</a>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="feature-card">
+                <h3>CRUD Operations</h3>
+                <p>Create, read, update, and delete book records through a structured RESTful API.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-card">
+                <h3>FastAPI Backend</h3>
+                <p>Built with FastAPI, a modern Python framework designed for scalable APIs.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-card">
+                <h3>SQLite Database</h3>
+                <p>Stores book information using SQLAlchemy ORM and a lightweight SQLite database.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="info-box">
+        <h2>API Endpoints</h2>
+
+        <table class="table table-bordered mt-3">
+            <thead>
+                <tr>
+                    <th>Method</th>
+                    <th>Endpoint</th>
+                    <th>Purpose</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/books</td>
+                    <td>View all books</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/books/{id}</td>
+                    <td>View a single book</td>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/books</td>
+                    <td>Create a new book</td>
+                </tr>
+                <tr>
+                    <td>PUT</td>
+                    <td>/api/books/{id}</td>
+                    <td>Update an existing book</td>
+                </tr>
+                <tr>
+                    <td>DELETE</td>
+                    <td>/api/books/{id}</td>
+                    <td>Delete a book</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>Book Library RESTful API Coursework Project</p>
+</footer>
+
+</body>
+</html>
